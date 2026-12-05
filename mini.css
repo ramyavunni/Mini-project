@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #f1f5f9;
+    display: flex;
+}
+
+.sidebar {
+    background: #173b67;
+    color: white;
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.sidebar a:hover {
+    background: #3478b9;
+}
+
+.main {
+    margin-left: 220px;
+    padding: 25px;
+    width: 100%;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+h1, h2 {
+    color: #173b67;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #dbeafe;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: #173b67;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width: 600px) {
+    .sidebar {
+        width: 120px;
+        padding: 10px;
+    }
+
+    .main {
+        margin-left: 120px;
+        padding: 10px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
